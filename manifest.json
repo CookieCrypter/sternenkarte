@@ -1,0 +1,16 @@
+{
+  "name": "Sternenkarte",
+  "version": "1.0.0",
+  "manifest_version": 1,
+  "author": "CookieCrypter",
+  "homepage_url": "https://cookiecrypter.github.io/sternenkarte/",
+  "icon": "/sternenkarte/logo.png",
+  "description": "Interaktive Sternenkarte des Sektors Proxus",
+  "action": {
+    "title": "Sternenkarte",
+    "icon": "/sternenkarte/icon.svg",
+    "popover": "/sternenkarte/",
+    "height": 640,
+    "width": 960
+  }
+}
